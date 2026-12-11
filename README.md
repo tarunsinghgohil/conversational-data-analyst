@@ -103,3 +103,7 @@ Input is validated server-side and analytics SQL is fixed and allowlisted. Produ
 - AI tool: GitHub Copilot / Copilot SDK in VS Code
 - AI assistance: repository inspection, implementation, tests and documentation
 - The candidate should review, test and explain the architecture and any changes made personally before submission.
+
+## Repository
+
+https://github.com/tarunsinghgohil/conversational-data-analyst

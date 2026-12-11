@@ -5,4 +5,8 @@ dist/
 *.sqlite
 coverage/
 *.tsbuildinfo
+*.pem
+*.key
+.env.*
+!.env.example
 .DS_Store
