@@ -18,7 +18,8 @@ export function getMonthlyOnboarding(db: Database): TableRow[] {
       SUM(CASE WHEN c.segment='CORPORATE' THEN 1 ELSE 0 END) AS corporate
     FROM onboarding_applications a JOIN customers c ON c.id=a.customer_id
     GROUP BY substr(a.application_date,1,7)
-    ORDER BY month ASC`);
+    ORDER BY month ASC
+    LIMIT 12`);
 }
 
 export function getBranchRejectionRates(db: Database): TableRow[] {
@@ -32,7 +33,8 @@ export function getBranchRejectionRates(db: Database): TableRow[] {
     JOIN onboarding_applications a ON a.customer_id=c.id
     GROUP BY b.id,b.name
     HAVING COUNT(a.id)>0
-    ORDER BY rejectionRate DESC,b.name ASC`);
+    ORDER BY rejectionRate DESC,b.name ASC
+    LIMIT 5`);
 }
 
 export function getRetailVsSme(db: Database): TableRow[] {
